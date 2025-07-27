@@ -1,13 +1,13 @@
-WIKI: Articulación Glenohumeral 
+**WIKI: Articulación Glenohumeral **
 
 Bienvenido, aquí encontraras la información general sobre la _articulación glenohumeral_.
 
 **CONTENIDO:**
 
--DEFINICION 
--ANATOMIA 
--BIOMECANICA
--LESIONES MAS COMUNES
+- DEFINICION 
+- ANATOMIA 
+- BIOMECANICA
+- LESIONES MAS COMUNES
 
 
 **DEFINICION** 
@@ -15,20 +15,20 @@ Bienvenido, aquí encontraras la información general sobre la _articulación gl
 
 
 **ANATOMIA**
--HUESOS: Humero donde encontramos la cabeza humeral y Escapula donde tenemos la cavidad glenoidea.
--MUSCULOS: Encontramos los 4 músculos del manguito rotador (Supraespinoso, Infraespinoso, Redondo menor, Supraescapular)
--LIGAMENTOS: Coracohumeral y glenohumeral.
--CAPSULA: Capsula articular
+- HUESOS: Humero donde encontramos la cabeza humeral y Escapula donde tenemos la cavidad glenoidea.
+- MUSCULOS: Encontramos los 4 músculos del manguito rotador (Supraespinoso, Infraespinoso, Redondo menor, Supraescapular)
+- LIGAMENTOS: Coracohumeral y glenohumeral.
+- CAPSULA: Capsula articular
 
 
 **BIOMECANICA**
--Realiza movimientos esenciales como: Flexión, Extensión, ABD, ADD, Rotación interna-externa y Circunducción.
+- Realiza movimientos esenciales como: Flexión, Extensión, ABD, ADD, Rotación interna-externa y Circunducción.
 
 
 **LESIONES MAS COMUNES**
--Luxación Glenohumeral: Sale la cabeza del humero de la cavidad glenoidea.
--Inestabilidad del Hombro: Se debe a anteriores luxaciones o movimientos exagerados.
--Tendinopatia del Manguito Rotador: Inflamación de algunos de los tendones del manguito rotador.
+- Luxación Glenohumeral: Sale la cabeza del humero de la cavidad glenoidea.
+- Inestabilidad del Hombro: Se debe a anteriores luxaciones o movimientos exagerados.
+- Tendinopatia del Manguito Rotador: Inflamación de algunos de los tendones del manguito rotador.
 
 
 _Referencias bibliográficas:_
